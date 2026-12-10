@@ -1,0 +1,35 @@
+name: Nightly LNY Mobile Electric Bot
+
+on:
+  schedule:
+    # รันอัตโนมัติทุกวัน เวลา 01:00 น. ตามเวลาประเทศไทย (18:00 UTC)
+    - cron: '0 18 * * *'
+  workflow_dispatch: # กดสั่งรันทดสอบด้วยตัวเองได้ตลอดเวลา
+
+permissions:
+  contents: write
+
+jobs:
+  update-warehouse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run LNY Sentinel & Market Pipeline
+        env:
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_ADMIN_USER_ID: ${{ secrets.LINE_ADMIN_USER_ID }}
+        run: node scripts/run_pipeline.js
+
+      - name: Commit and push updated database
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "LNY Sentinel Bot"
+          git add database/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update mobile & electric database" && git push)

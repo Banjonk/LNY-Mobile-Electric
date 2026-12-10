@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LNY Mobile & Electric | ศูนย์รวมดีลสินค้าไอที มือถือ เครื่องใช้ไฟฟ้า & โซลาร์เซลล์</title>
+  <meta name="description" content="รวมโปรโมชั่นสินค้าไอที สมาร์ทโฟน โน้ตบุ๊ก เครื่องใช้ไฟฟ้าจาก Official Store พร้อมเครื่องคำนวณกำลังไฟและขนาดเบรกเกอร์ฟรี พัฒนาโดย LNY Digital Solution" />
+  <!-- Semantic SEO & Social Sharing (Open Graph) -->
+  <link rel="canonical" href="https://banjonk.github.io/LNY-Mobile-Electric/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LNY Mobile & Electric" />
+  <meta property="og:title" content="LNY Mobile & Electric | ศูนย์รวมดีลสินค้าไอที มือถือ เครื่องใช้ไฟฟ้า & โซลาร์เซลล์" />
+  <meta property="og:description" content="รวมโปรโมชั่นและโค้ดส่วนลดจากร้านค้าทางการ Samsung, Advice, OPPO, Power Buy, LG, Electrolux พร้อมเครื่องคำนวณกำลังไฟและขนาดเบรกเกอร์ฟรี" />
+  <meta property="og:url" content="https://banjonk.github.io/LNY-Mobile-Electric/" />
+  <meta property="og:image" content="https://banjonk.github.io/LNY-Mobile-Electric/banner.jpg" />
+
+  <!-- Schema.org JSON-LD for Googlebot -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "LNY Mobile & Electric",
+        "alternateName": "LNY Digital Platform ลุ่มน้ำยม",
+        "url": "https://banjonk.github.io/LNY-Mobile-Electric/",
+        "description": "ศูนย์รวมดีลสินค้าไอที สมาร์ทโฟน คอมพิวเตอร์ เครื่องใช้ไฟฟ้าจาก Official Store และเครื่องมือคำนวณกำลังไฟฟ้า",
+        "inLanguage": "th"
+      },
+      {
+        "@type": "Organization",
+        "name": "LNY Digital Solution",
+        "url": "https://banjonk.github.io/LNY-Mobile-Electric/",
+        "sameAs": [
+          "https://www.youtube.com/@ยิ่งแก่ยิ่งเก๋าก้าวทันเทคโนโลยี"
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "name": "เครื่องคำนวณกำลังไฟ & ขนาดเบรกเกอร์ LNY",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "THB"
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Navbar -->
+  <header class="sticky top-0 z-50 bg-[#071128]/95 backdrop-blur-md border-b border-cyan-500/20">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand Logo -->
+   <a href="#" class="flex items-center gap-3">
+     <img src="LNY_Logo.png" alt="LNY Digital Solutions" class="w-12 h-12 rounded-full object-contain bg-[#071128] p-0.5 border border-cyan-400 cyan-glow" />
+     <div>
+       <span class="text-[10px] tracking-widest text-cyan-400 block uppercase">LNY Digital Platform | ลุ่มน้ำยม</span>
+       <span class="text-lg font-bold tracking-wide text-white">LNY <span class="text-cyan-400">MOBILE & ELECTRIC</span></span>
+     </div>
+   </a>
+      <!-- Search Bar -->
+      <div class="flex-1 max-w-md w-full order-3 md:order-2">
+        <div class="relative">
+          <input id="searchInput" type="text" placeholder="ค้นหาแบรนด์ สินค้าไอที มือถือ หรือเครื่องใช้ไฟฟ้า..."
+            class="w-full bg-[#0d1b3e] border border-cyan-500/30 rounded-full py-2 pl-10 pr-4 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-400" />
+          <svg class="w-4 h-4 text-cyan-400 absolute left-3.5 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2 order-2 md:order-3">
+        <a href="#calculator" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-cyan-500/30">
+          ⚡ คำนวณกำลังไฟ
+        </a>
+        <button type="button" data-jump-cat="installment"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition">
+          💳 ผ่อนไม่ง้อบัตร
+        </button>
+        <a href="#dealsGrid"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-cyan-400 hover:bg-cyan-300 text-slate-950 transition">
+          🔥 ช้อปดีลทั้งหมด
+        </a>
+        <a href="https://fastwork.co" target="_blank" rel="noopener"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-cyan-400 hover:bg-cyan-300 text-slate-950 transition">
+          สั่งทำระบบเว็บ
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-6 space-y-6">
+
+    <!-- Hero Carousel Slideshow (ดึงข้อมูลอัตโนมัติจาก database/hot_deals) -->
+    <section class="relative rounded-2xl overflow-hidden glass-card border border-cyan-400/30">
+      <div id="heroSlides" class="relative min-h-[270px] md:min-h-[320px] flex items-center"></div>
+      <div class="flex justify-center gap-2 pb-4" id="slideDots"></div>
+    </section>
+
+    <!-- Filter Bar + Power Calculator Row -->
+    <section id="calculator" class="grid lg:grid-cols-12 gap-5 items-start">
+      <!-- Category Pills -->
+      <div class="lg:col-span-7 glass-card rounded-2xl p-5 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold text-cyan-300 uppercase tracking-wider">เลือกหมวดหมู่สินค้าและแบรนด์</h2>
+          <span id="resultCount" class="text-xs text-slate-400">กำลังโหลดข้อมูล...</span>
+        </div>
+        <div class="flex flex-wrap gap-2" id="categoryButtons">
+          <button type="button" data-cat="all" class="cat-btn active">⚡ ทั้งหมด</button>
+          <button type="button" data-cat="mobile" class="cat-btn">📱 สมาร์ทโฟน & แท็บเล็ต</button>
+          <button type="button" data-cat="computer" class="cat-btn">💻 คอมพิวเตอร์ & โน้ตบุ๊ก</button>
+          <button type="button" data-cat="appliance" class="cat-btn">🔌 เครื่องใช้ไฟฟ้าในบ้าน</button>
+          <button type="button" data-cat="installment" class="cat-btn">💳 ผ่อนชำระ & มือสองคัดเกรด</button>
+          <button type="button" data-cat="gaming" class="cat-btn">🎮 เติมเกม & ดิจิทัล</button>
+        </div>
+      </div>
+
+      <!-- Mini Power & Breaker Calculator -->
+      <div class="lg:col-span-5 glass-card rounded-2xl p-5 space-y-3 border border-cyan-400/35">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold text-cyan-300 flex items-center gap-1.5">
+            🛠️ เครื่องคำนวณกำลังไฟ & ขนาดเบรกเกอร์
+          </h2>
+          <span class="text-[11px] text-slate-400">1 เฟส 220V</span>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <div>
+            <label for="wattInput" class="text-[11px] text-slate-400 block mb-1">กำลังไฟรวม (วัตต์)</label>
+            <input id="wattInput" type="number" value="2200" min="100" step="100"
+              class="w-full bg-[#08132b] border border-slate-700 rounded-lg px-2.5 py-1.5 text-sm text-white focus:border-cyan-400 focus:outline-none" />
+          </div>
+          <div>
+            <label for="hourInput" class="text-[11px] text-slate-400 block mb-1">ใช้งาน (ชม./วัน)</label>
+            <input id="hourInput" type="number" value="5" min="1" max="24"
+              class="w-full bg-[#08132b] border border-slate-700 rounded-lg px-2.5 py-1.5 text-sm text-white focus:border-cyan-400 focus:outline-none" />
+          </div>
+          <div class="flex items-end">
+            <button type="button" id="calcBtn" class="w-full py-1.5 px-3 rounded-lg bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-semibold text-xs transition">
+              คำนวณทันที
+            </button>
+          </div>
+        </div>
+        <div id="calcResult" class="text-xs bg-[#08132b] border border-cyan-500/20 rounded-xl p-3 text-slate-200 leading-relaxed">
+          กระแสไฟ: <strong class="text-cyan-400">10.00 A</strong> | แนะนำเบรกเกอร์: <strong class="text-emerald-400">16A (สาย THW 2.5 sq.mm)</strong> | ค่าไฟโดยประมาณ: <strong class="text-amber-400">~1,485 บาท/เดือน</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Affiliate Cards Grid -->
+    <section id="dealsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#050a18] border-t border-slate-800/80 mt-12">
+    <div class="max-w-7xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-6 text-xs text-slate-400">
+      <div class="space-y-2">
+        <div class="text-sm font-bold text-white">LNY <span class="text-cyan-400">MOBILE & ELECTRIC</span></div>
+        <p class="leading-relaxed">
+          แพลตฟอร์มรวบรวมโปรโมชันสินค้าไอที สมาร์ทโฟน คอมพิวเตอร์ และเครื่องใช้ไฟฟ้าจากพาร์ทเนอร์ร้านค้าทางการ พัฒนาโดยทีมงาน <strong class="text-slate-200">LNY Digital Solution (ลุ่มน้ำยม)</strong>
+        </p>
+      </div>
+      <div class="space-y-2">
+        <div class="text-sm font-semibold text-slate-200">การเปิดเผยข้อมูลพันธมิตร (Affiliate Disclosure)</div>
+        <p class="leading-relaxed">
+          เว็บไซต์นี้เข้าร่วมโปรแกรมพันธมิตรอย่างเป็นทางการ (ACCESSTRADE / Involve Asia) เมื่อท่านคลิกสั่งซื้อสินค้าผ่านลิงก์บนเว็บไซต์ เราอาจได้รับค่าคอมมิชชันเล็กน้อยโดยที่ท่านไม่ต้องจ่ายเงินเพิ่มแต่อย่างใด
+        </p>
+      </div>
+      <div class="space-y-2 md:text-right">
+     <div class="text-sm font-semibold text-slate-200">เงื่อนไขการสั่งซื้อและรับประกัน</div>
+     <p>การชำระเงิน การจัดส่ง และการรับประกันสินค้า</p>
+     <p>เป็นไปตามเงื่อนไขของร้านค้าทางการแต่ละแบรนด์โดยตรง</p>
+     <p class="text-cyan-400 pt-1">© 2026 LNY Digital Platform. All rights reserved.</p>
+     <div class="pt-2 space-x-3 text-slate-400">
+          <a href="about.html" class="hover:text-cyan-400 underline">เกี่ยวกับเรา</a>
+          <a href="privacy.html" class="hover:text-cyan-400 underline">นโยบายความเป็นส่วนตัว</a>
+          <a href="terms.html" class="hover:text-cyan-400 underline">ข้อกำหนดการใช้งาน</a>
+        </div>
+   </div>
+    </div>
+  </footer>
+
+  <!-- เชื่อมฐานข้อมูลในโฟลเดอร์ database/ และเครื่องยนต์ app.js -->
+  <script src="database/hot_deals.js"></script>
+  <script src="database/affiliates.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
