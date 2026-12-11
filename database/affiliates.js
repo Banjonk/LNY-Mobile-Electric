@@ -1,4 +1,4 @@
-// Auto-updated by LNY Sentinel Bot (10/12/2569 14:23:57)
+// Auto-crawled by LNY Sentinel Bot (11/12/2569 15:49:13)
 window.LNY_AFFILIATES = [
   {
     "id": "samsung",
@@ -9,8 +9,10 @@ window.LNY_AFFILIATES = [
     "desc": "ดีลตรงจาก Samsung ประเทศไทย ผ่อน 0% พร้อมของแถมพิเศษ",
     "samplePrice": "อัปเดตโปรโมชันล่าสุดจากศูนย์ Samsung",
     "url": "https://atth.me/00e9ms002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/a89cf525e1d9f04d16ce31165e139a4b/ogImage_20260318090949.jpeg",
+    "keywords": "samsung thailand สมาร์ทโฟน galaxy & เครื่องใช้ไฟฟ้า ดีลตรงจาก samsung ประเทศไทย ผ่อน 0% พร้อมของแถมพิเศษ  สมาร์ทโฟน มือถือ โทรศัพท์ 5g iphone galaxy oppo xiaomi vivo realme เคส สายชาร์จ"
   },
   {
     "id": "advice",
@@ -21,8 +23,10 @@ window.LNY_AFFILIATES = [
     "desc": "เช็กราคาอุปกรณ์คอมพิวเตอร์ จอคอม และสินค้าไอทีราคาพิเศษ",
     "samplePrice": "ส่วนลดอุปกรณ์ IT และโน้ตบุ๊กประจำสัปดาห์",
     "url": "https://atth.me/00cxqr002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/7fa732b517cbed14a48843d74526c11a/ogImage_20260429061652.jpeg",
+    "keywords": "advice online โน้ตบุ๊ก คอมประกอบ อุปกรณ์ it เช็กราคาอุปกรณ์คอมพิวเตอร์ จอคอม และสินค้าไอทีราคาพิเศษ  คอมพิวเตอร์ โน้ตบุ๊ก notebook laptop macbook ipad การ์ดจอ จอคอม คอมประกอบ เกมมิ่ง"
   },
   {
     "id": "oppo",
@@ -33,8 +37,10 @@ window.LNY_AFFILIATES = [
     "desc": "สั่งซื้อมือถือ OPPO ประกันศูนย์ไทยแท้ ส่งฟรีถึงบ้าน",
     "samplePrice": "โปรโมชันสมาร์ทโฟน OPPO ทุกรุ่น",
     "url": "https://atth.me/00hkbm002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/3a15c7d0bbe60300a39f76f8a5ba6896/ogImage_20260630100456.jpeg",
+    "keywords": "oppo thailand สมาร์ทโฟน oppo ทุกรุ่น สั่งซื้อมือถือ oppo ประกันศูนย์ไทยแท้ ส่งฟรีถึงบ้าน  สมาร์ทโฟน มือถือ โทรศัพท์ 5g iphone galaxy oppo xiaomi vivo realme เคส สายชาร์จ"
   },
   {
     "id": "powerbuy",
@@ -45,8 +51,10 @@ window.LNY_AFFILIATES = [
     "desc": "ศูนย์รวมเครื่องใช้ไฟฟ้าและสินค้าอิเล็กทรอนิกส์ชั้นนำ",
     "samplePrice": "ดีลเครื่องใช้ไฟฟ้าลดสูงสุด 50%",
     "url": "https://atth.me/000bo2002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/16a5cdae362b8d27a1d8f8c7b78b4330/ogImage_20251104024705.jpeg",
+    "keywords": "power buy ทีวี แอร์ ตู้เย็น เครื่องซักผ้า ศูนย์รวมเครื่องใช้ไฟฟ้าและสินค้าอิเล็กทรอนิกส์ชั้นนำ  เครื่องใช้ไฟฟ้า แอร์ ตู้เย็น เครื่องซักผ้า ทีวี tv oled เครื่องดูดฝุ่น ไมโครเวฟ พัดลม"
   },
   {
     "id": "ustore",
@@ -57,8 +65,10 @@ window.LNY_AFFILIATES = [
     "desc": "ช้อป iPad, MacBook และอุปกรณ์ Apple ราคาพิเศษจากตัวแทนทางการ",
     "samplePrice": "ราคาพิเศษสำหรับนักศึกษาและบุคลากร",
     "url": "https://atth.me/00eekf002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/cfcd208495d565ef66e7dff9f98764da/ogImage_20250822102229.jpeg",
+    "keywords": "ustore by spvi สินค้า apple & อุปกรณ์เสริมแท้ ช้อป ipad, macbook และอุปกรณ์ apple ราคาพิเศษจากตัวแทนทางการ  คอมพิวเตอร์ โน้ตบุ๊ก notebook laptop macbook ipad การ์ดจอ จอคอม คอมประกอบ เกมมิ่ง"
   },
   {
     "id": "mobi",
@@ -69,8 +79,10 @@ window.LNY_AFFILIATES = [
     "desc": "รวมอุปกรณ์เสริมมือถือ เคส สายชาร์จ และ Gadget คุณภาพ",
     "samplePrice": "อุปกรณ์เสริมแท้รับประกันศูนย์",
     "url": "https://atth.me/00elzz002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/cfcd208495d565ef66e7dff9f98764da/ogImage_20251215070603.png",
+    "keywords": "mobi online by spvi สมาร์ทโฟนและอุปกรณ์เสริมแท้ รวมอุปกรณ์เสริมมือถือ เคส สายชาร์จ และ gadget คุณภาพ  สมาร์ทโฟน มือถือ โทรศัพท์ 5g iphone galaxy oppo xiaomi vivo realme เคส สายชาร์จ"
   },
   {
     "id": "speed",
@@ -81,8 +93,10 @@ window.LNY_AFFILIATES = [
     "desc": "อุปกรณ์คอมพิวเตอร์สเปกแรง ราคาคุ้มค่าสำหรับสายทำงานและเกมเมอร์",
     "samplePrice": "โปรคอมเซ็ตและเกมมิ่งเกียร์ราคาพิเศษ",
     "url": "https://atth.me/002bj9002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://accesstrade.global/Assets/img/AT_logo.png",
+    "keywords": "speed computer โน้ตบุ๊ก การ์ดจอ อุปกรณ์เกมมิ่ง อุปกรณ์คอมพิวเตอร์สเปกแรง ราคาคุ้มค่าสำหรับสายทำงานและเกมเมอร์  คอมพิวเตอร์ โน้ตบุ๊ก notebook laptop macbook ipad การ์ดจอ จอคอม คอมประกอบ เกมมิ่ง"
   },
   {
     "id": "tgfone",
@@ -93,8 +107,10 @@ window.LNY_AFFILIATES = [
     "desc": "รวมโปรโมชันสมาร์ทโฟนหลากแบรนด์ พร้อมส่วนลดและของแถมจัดเต็ม",
     "samplePrice": "โปรสมาร์ทโฟนพร้อมของแถมจัดเต็ม",
     "url": "https://atth.me/008jzz002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://accesstrade.global/Assets/img/AT_logo.png",
+    "keywords": "tg fone มือถือทุกแบรนด์ดัง ประกันศูนย์ รวมโปรโมชันสมาร์ทโฟนหลากแบรนด์ พร้อมส่วนลดและของแถมจัดเต็ม  สมาร์ทโฟน มือถือ โทรศัพท์ 5g iphone galaxy oppo xiaomi vivo realme เคส สายชาร์จ"
   },
   {
     "id": "lenovo",
@@ -105,8 +121,10 @@ window.LNY_AFFILIATES = [
     "desc": "สั่งซื้อโน้ตบุ๊ก Lenovo ThinkPad, IdeaPad, Legion ตรงจากผู้ผลิต",
     "samplePrice": "ดีลตรงจาก Lenovo Official Store",
     "url": "https://atth.me/0035m8002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/185c29dc24325934ee377cfda20e414c/ogImage_20260203034511.jpeg",
+    "keywords": "lenovo thailand โน้ตบุ๊กทำงานและเกมมิ่งระดับโปร สั่งซื้อโน้ตบุ๊ก lenovo thinkpad, ideapad, legion ตรงจากผู้ผลิต  คอมพิวเตอร์ โน้ตบุ๊ก notebook laptop macbook ipad การ์ดจอ จอคอม คอมประกอบ เกมมิ่ง"
   },
   {
     "id": "electrolux",
@@ -117,8 +135,10 @@ window.LNY_AFFILIATES = [
     "desc": "เครื่องใช้ไฟฟ้าภายในบ้านคุณภาพสูง รับประกันศูนย์ Electrolux",
     "samplePrice": "เครื่องใช้ไฟฟ้าในบ้านรับประกันศูนย์",
     "url": "https://atth.me/00bhww002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://accesstrade.global/Assets/img/AT_logo.png",
+    "keywords": "electrolux thailand เครื่องซักผ้า เครื่องดูดฝุ่น เครื่องครัว เครื่องใช้ไฟฟ้าภายในบ้านคุณภาพสูง รับประกันศูนย์ electrolux  เครื่องใช้ไฟฟ้า แอร์ ตู้เย็น เครื่องซักผ้า ทีวี tv oled เครื่องดูดฝุ่น ไมโครเวฟ พัดลม"
   },
   {
     "id": "lg",
@@ -129,8 +149,10 @@ window.LNY_AFFILIATES = [
     "desc": "นวัตกรรมเครื่องใช้ไฟฟ้า LG สั่งซื้อออนไลน์พร้อมบริการติดตั้ง",
     "samplePrice": "โปรโมชันสมาร์ททีวีและเครื่องใช้ไฟฟ้า LG",
     "url": "https://atth.me/00dt3b002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/9246444d94f081e3549803b928260f56/ogImage_20260213090800.jpeg",
+    "keywords": "lg thailand สมาร์ททีวี แอร์ ตู้เย็น lg นวัตกรรมเครื่องใช้ไฟฟ้า lg สั่งซื้อออนไลน์พร้อมบริการติดตั้ง  เครื่องใช้ไฟฟ้า แอร์ ตู้เย็น เครื่องซักผ้า ทีวี tv oled เครื่องดูดฝุ่น ไมโครเวฟ พัดลม"
   },
   {
     "id": "singer",
@@ -141,8 +163,10 @@ window.LNY_AFFILIATES = [
     "desc": "เครื่องใช้ไฟฟ้าในบ้านและอุปกรณ์ทำธุรกิจ ผ่อนชำระสะดวก",
     "samplePrice": "เครื่องใช้ไฟฟ้าและตู้แช่ผ่อนชำระได้",
     "url": "https://atth.me/00e426002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://accesstrade.global/Assets/img/AT_logo.png",
+    "keywords": "singer thailand เครื่องใช้ไฟฟ้าและตู้แช่เชิงพาณิชย์ เครื่องใช้ไฟฟ้าในบ้านและอุปกรณ์ทำธุรกิจ ผ่อนชำระสะดวก  เครื่องใช้ไฟฟ้า แอร์ ตู้เย็น เครื่องซักผ้า ทีวี tv oled เครื่องดูดฝุ่น ไมโครเวฟ พัดลม"
   },
   {
     "id": "thisshop",
@@ -153,8 +177,10 @@ window.LNY_AFFILIATES = [
     "desc": "สมัครวงเงินผ่อนสินค้าออนไลน์ได้ง่ายๆ ไม่ต้องใช้บัตรเครดิต",
     "samplePrice": "สมัครวงเงินผ่อนสินค้าออนไลน์ทันที",
     "url": "https://atth.me/00btpa002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://images.accesstrade.in.th/acf4b89d3d503d8252c9c4ba75ddbf6d/ogImage_20250901100937.png",
+    "keywords": "this shop ผ่อนมือถือ & สินค้าไอทีออนไลน์ สมัครวงเงินผ่อนสินค้าออนไลน์ได้ง่ายๆ ไม่ต้องใช้บัตรเครดิต  ผ่อนมือถือ ผ่อนสินค้า ไม่ใช้บัตรเครดิต มือสอง หลุดจำนำ ราคาถูก"
   },
   {
     "id": "compasia",
@@ -165,8 +191,10 @@ window.LNY_AFFILIATES = [
     "desc": "สมาร์ทโฟนมือสองผ่านการตรวจเช็ก 32 ขั้นตอน ราคาประหยัดคุ้มค่า",
     "samplePrice": "สมาร์ทโฟนมือสองตรวจเช็ก 32 จุด",
     "url": "https://atth.me/00djzt002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://accesstrade.global/Assets/img/AT_logo.png",
+    "keywords": "compasia thailand มือถือมือสองสภาพนางฟ้า ประกันศูนย์ สมาร์ทโฟนมือสองผ่านการตรวจเช็ก 32 ขั้นตอน ราคาประหยัดคุ้มค่า  ผ่อนมือถือ ผ่อนสินค้า ไม่ใช้บัตรเครดิต มือสอง หลุดจำนำ ราคาถูก"
   },
   {
     "id": "codashop",
@@ -177,7 +205,9 @@ window.LNY_AFFILIATES = [
     "desc": "เติมเกมแท้ รวดเร็ว ปลอดภัย รองรับทุกช่องทางชำระเงิน",
     "samplePrice": "เติมเกมรวดเร็วไม่ต้องล็อกอิน",
     "url": "https://atth.me/00d1oq002anw",
-    "lastChecked": "10/12/2569 14:23:57",
-    "linkActive": true
+    "lastChecked": "11/12/2569 15:49:13",
+    "linkActive": true,
+    "image": "https://accesstrade.global/Assets/img/AT_logo.png",
+    "keywords": "codashop เติมคูปองและไอเทมเกมออนไลน์ เติมเกมแท้ รวดเร็ว ปลอดภัย รองรับทุกช่องทางชำระเงิน  เติมเกม คูปอง rov free fire pubg valorant บัตรเติมเงิน"
   }
 ];

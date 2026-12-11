@@ -1,21 +1,39 @@
 [
   {
-    "id": "slide-1",
-    "tag": "DIRECT OFFICIAL STORES • อัปเดตดีลอัตโนมัติ",
+    "id": "main-banner",
+    "tag": "LNY MOBILE & ELECTRIC • 11/12/2569",
     "tagColor": "cyan",
-    "title": "LNY MOBILE & ELECTRIC",
+    "title": "ศูนย์รวมดีลสินค้าไอที มือถือ & เครื่องใช้ไฟฟ้า",
     "subtitle": "ศูนย์รวมดีลสินค้าไอที มือถือ & เครื่องใช้ไฟฟ้า",
-    "desc": "รวมโปรโมชั่นและโค้ดส่วนลดจากร้านค้าทางการ Advice, Samsung, OPPO, Power Buy, LG, Electrolux และแบรนด์ชั้นนำ คลิกเดียวถึงหน้าโปรโมชันแท้ 100%",
+    "desc": "รวมโปรโมชันที่ดีที่สุดจาก Advice, Samsung, OPPO, Power Buy, TG Fone, Lenovo, Electrolux, LG",
     "primaryBtnText": "ช้อปดีลสุดคุ้มประจำวัน →",
     "primaryBtnUrl": "#dealsGrid",
     "secondaryBtnText": "เครื่องคำนวณกำลังไฟ & โซลาร์เซลล์",
     "secondaryBtnUrl": "#calculator",
     "stats": [
-      { "value": "15+ แบรนด์", "label": "พาร์ทเนอร์ร้านค้าทางการและศูนย์บริการ", "color": "text-cyan-400" },
-      { "value": "ผ่อน 0%", "label": "รองรับทั้งบัตรเครดิตและผ่อนไม่ง้อบัตร", "color": "text-emerald-400" },
-      { "value": "เช็กลิงก์ 24 ชม.", "label": "ระบบ LNY Sentinel Bot ตรวจลิงก์ทุกคืน", "color": "text-amber-400" },
-      { "value": "ฟรีเครื่องมือช่าง", "label": "คำนวณขนาดสายไฟ เบรกเกอร์ และแผงโซลาร์", "color": "text-purple-400" }
-    ]
+      {
+        "value": "15+ แบรนด์",
+        "label": "พาร์ทเนอร์ร้านค้าทางการและศูนย์บริการ",
+        "color": "text-cyan-400"
+      },
+      {
+        "value": "ผ่อน 0%",
+        "label": "รองรับทั้งบัตรเครดิตและผ่อนไม่ง้อบัตร",
+        "color": "text-emerald-400"
+      },
+      {
+        "value": "เช็กลิงก์ 24 ชม.",
+        "label": "ระบบ LNY Sentinel Bot ตรวจลิงก์ทุกคืน",
+        "color": "text-amber-400"
+      },
+      {
+        "value": "ฟรีเครื่องมือช่าง",
+        "label": "คำนวณขนาดสายไฟ เบรกเกอร์ และแผงโซลาร์",
+        "color": "text-purple-400"
+      }
+    ],
+    "image": "banner.jpg",
+    "url": "#dealsGrid"
   },
   {
     "id": "slide-2",
