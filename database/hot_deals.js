@@ -1,8 +1,8 @@
-// Auto-updated by LNY Sentinel Bot (24/12/2569 05:28:52)
+// Auto-updated by LNY Sentinel Bot (25/12/2569 05:25:05)
 window.LNY_HOT_DEALS = [
   {
     "id": "main-banner",
-    "tag": "LNY MOBILE & ELECTRIC • 24/12/2569",
+    "tag": "LNY MOBILE & ELECTRIC • 25/12/2569",
     "tagColor": "cyan",
     "title": "ศูนย์รวมดีลสินค้าไอที มือถือ & เครื่องใช้ไฟฟ้า",
     "subtitle": "ศูนย์รวมดีลสินค้าไอที มือถือ & เครื่องใช้ไฟฟ้า",
